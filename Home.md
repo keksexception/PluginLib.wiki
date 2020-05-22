@@ -66,7 +66,7 @@ After `handleMessage()` returns `true`, the `Messagehandler` gets removed from t
 ## Get boolean input
 	
 	public void tutorial(Player p) {
-		String question = "How you want call your pet cutie?";
+		String question = "Do you want call your pet cutie?";
 		InputHandler.getYesNoFeedback(p, question, "§a[Yes]", "§c[No]", new YesNoCallback() {
 			
 			@Override
