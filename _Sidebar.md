@@ -1,1 +1,1 @@
-#NPC
+https://github.com/keksexception/PluginLib/wiki#create-a-npc
