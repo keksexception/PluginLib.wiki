@@ -90,8 +90,7 @@ After `handleMessage()` returns `true`, the `Messagehandler` gets removed from t
 	}
 # Bungeecord
 ## Send user to another server
-`BungeeAPI.registerChannel(this);` register the BungeeCord channel in you `onEnable()` method.
-`BungeeAPI.sendToServer(yourPlugin.getInstance(), "Lobby-1", player);` send the player to the server Lobby-1
+`BungeeAPI.sendToServer("Lobby-1", player);` send the player to the server Lobby-1
 # ItemBuilders
 ## The ItemBuilder
 Create a diamondblock with the name **Diamooonddds** :D and the lore **Iam rich!!**
