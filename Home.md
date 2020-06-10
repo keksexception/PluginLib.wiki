@@ -27,7 +27,7 @@ Welcome to the PluginLib wiki!
 ## Get packets which the server sends
 	
 	@EventHandler
-	public void onPacketReceived(PacketSendEvent e) {
+	public void onPacketSend(PacketSendEvent e) {
 		Player player = e.getTo(); //get the player who should receive the packet
 		Packet<?> packet = (Packet<?>) e.getPacket(); //get the packet
 		ChannelHandlerContext context = e.getChannelHandlerContext(); //get the channelhandler
